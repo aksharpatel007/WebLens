@@ -124,6 +124,13 @@ docker run --rm \
   weblens/weblens
 ```
 
+## Troubleshooting
+
+- **`Cannot find package 'tsx'` or `'eslint' is not recognized`:** Run `npm install` in the repository root (and `npm install --prefix frontend` for the UI) before running dev, test, or lint commands.
+- **Playwright browser missing errors:** Run `npx playwright install` (and `npx playwright install-deps` on Linux) after installing dependencies.
+- **Docker report output permissions:** Ensure the host `./reports` directory exists and is writable by the container user before mounting it with `-v $(pwd)/reports:/opt/reports`.
+- **Stopping an audit cleanly:** Press `s` in the backend terminal to request a graceful stop so SQLite state is saved and can be resumed with `RESUME_RUN_ID`.
+
 ## Environment Variables
 
 The crawler can be configured using environment variables.  

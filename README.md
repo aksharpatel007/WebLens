@@ -56,7 +56,7 @@ The tool can be configured using [environment variables](#environment-variables)
 - Empty anchor links
 - Stats by locales
 - Analyse text's complexity (something like [Scolarius](https://www.scolarius.com/))
-- JSON-LD structure (`@context": "https://schema.org"`)
+- JSON-LD structure (`"@context": "https://schema.org"`)
 - Detects duplicates
 - Information Architecture plugin
 
@@ -96,6 +96,16 @@ RESUME_RUN_ID=42 WEBSITE_ID=your_site npm start
 ```
 
 You can also use `RESUME_RUN_ID` to regenerate `report.json`, `report.xlsx` and `sitemap.xml` from a previous crawl stored in the same report directory. This is useful when the crawl is already complete and you want to rebuild the final artifacts from the existing database.
+
+## Development & Verification
+
+Run the available checks from `package.json` after making changes:
+
+```shell
+npm test
+npm run lint
+npm run format:check
+```
 
 ## Build & run a docker image locally
 

@@ -13,7 +13,7 @@ Built on top of Playwright, it crawls websites and runs a series of customizable
 - Performance insights (Lighthouse-like audits)
 - Security checks (SSL, headers, certificates)
 - Media analysis (images size, metadata, etc.)
-- Resource analysis (PDF, downloads, MIME types)x`
+- Resource analysis (PDF, downloads, MIME types)
 - Structured JSON reports (one per URL)
 - Stop and resume audits
   
